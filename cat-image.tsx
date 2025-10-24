@@ -19,7 +19,7 @@ export function CatImage({ url }: CatProps) {
 
     return (
         <div className={styles.page}>
-            <button onClick={refreshImage} className={styles.button}>違う画像に変更</button>
+            <button onClick={refreshImage} className={styles.button}>one more cat!!!</button>
             <div className={styles.frame}>
             {imageUrl&&<img src={imageUrl} alt="" className={styles.img}/>}
             </div>
